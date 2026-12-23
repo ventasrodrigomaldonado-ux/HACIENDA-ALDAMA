@@ -1,0 +1,1 @@
+Imagen principal: sube el render oficial de fachada con nombre fachada-principal.jpg.
