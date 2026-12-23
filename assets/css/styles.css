@@ -18,3 +18,13 @@
 .floorplan span{color:#17130a;background:#d4af37;padding:8px 12px;text-shadow:none;}
 .price-reference{margin-top:45px;}
 @media(max-width:700px){.prototype-gallery{grid-template-columns:1fr;grid-auto-rows:250px;}.prototype-gallery button:first-child{grid-column:auto;}.section-heading{font-size:29px;}.floorplan{padding:8px;}}
+
+
+/* Fondo ambiental fijo: discreto, desenfocado y separado de la portada */
+html,body{min-height:100%;}
+body{position:relative;isolation:isolate;background:transparent;}
+body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(5,5,5,.70),rgba(5,5,5,.76)),url('../images/fondos/fondo-fijo-hacienda-aldama.jpg') center center/cover no-repeat;filter:blur(4px);transform:scale(1.025);}
+.hero{background-image:linear-gradient(#05050577,#05050599),url('../images/fondos/portada-hacienda-aldama.jpg');background-position:center;background-size:cover;}
+.subhero{background-image:linear-gradient(90deg,rgba(5,5,5,.78),rgba(5,5,5,.56));}
+.intro,.models,.contact,.details{background:rgba(9,9,9,.58);}
+.amenities,.gallery,.location{background:rgba(17,17,17,.78);}
