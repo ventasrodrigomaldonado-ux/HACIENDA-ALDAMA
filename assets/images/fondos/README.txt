@@ -1,0 +1,1 @@
+Imagen fija secundaria: sube el fondo oficial con nombre fondo-secundario.jpg.
