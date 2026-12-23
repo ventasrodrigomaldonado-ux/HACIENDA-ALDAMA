@@ -28,3 +28,11 @@ body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:non
 .subhero{background-image:linear-gradient(90deg,rgba(5,5,5,.78),rgba(5,5,5,.56));}
 .intro,.models,.contact,.details{background:rgba(9,9,9,.58);}
 .amenities,.gallery,.location{background:rgba(17,17,17,.78);}
+
+
+/* Fotografías principales en las tarjetas de prototipos */
+.cards a{overflow:hidden;padding:0 0 26px;}
+.cards .card-image{display:block;width:100%;height:220px;object-fit:cover;object-position:center;margin:0 0 22px;}
+.cards a>small,.cards a>h3,.cards a>p,.cards a>b,.cards a>span{margin-left:26px;margin-right:26px;}
+.cards a>small{margin-top:0;}
+@media(max-width:700px){.cards .card-image{height:230px;}}
