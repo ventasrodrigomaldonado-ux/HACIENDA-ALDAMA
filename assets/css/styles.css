@@ -36,3 +36,10 @@ body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:non
 .cards a>small,.cards a>h3,.cards a>p,.cards a>b,.cards a>span{margin-left:26px;margin-right:26px;}
 .cards a>small{margin-top:0;}
 @media(max-width:700px){.cards .card-image{height:230px;}}
+
+
+/* Accesos de ubicación y documento de estudio de zona */
+.location-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
+.location-actions a{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:13px 19px;font-size:9px;letter-spacing:1.4px;transition:background .25s,color .25s;}
+.location-actions a:hover{background:var(--gold);color:#090909;}
+@media(max-width:700px){.location-actions{flex-direction:column;align-items:stretch;}.location-actions a{text-align:center;}}
