@@ -1,0 +1,1 @@
+Sube ocho imágenes oficiales con nombres galeria-01.jpg hasta galeria-08.jpg. La galería permite ampliar y cerrar con clic o Escape.
