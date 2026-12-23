@@ -43,3 +43,23 @@ body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:non
 .location-actions a{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:13px 19px;font-size:9px;letter-spacing:1.4px;transition:background .25s,color .25s;}
 .location-actions a:hover{background:var(--gold);color:#090909;}
 @media(max-width:700px){.location-actions{flex-direction:column;align-items:stretch;}.location-actions a{text-align:center;}}
+
+
+/* Contacto directo y ficha del asesor inmobiliario */
+.location-actions a{font-weight:600;min-height:48px;display:inline-flex;align-items:center;justify-content:center;background:rgba(212,175,55,.08);}
+.location-actions a:hover{background:var(--gold);color:#090909;}
+.contact-intro{max-width:720px;margin:0 auto 32px;color:#c8c3b7;}
+.contact-card{max-width:650px;margin:35px auto 0;padding:32px;text-align:left;border:1px solid #d4af3770;background:linear-gradient(145deg,rgba(28,25,18,.96),rgba(10,10,10,.96));box-shadow:0 18px 55px #0008;}
+.contact-card-heading{display:flex;align-items:center;gap:18px;padding-bottom:22px;border-bottom:1px solid #ffffff25;}
+.contact-monogram{width:62px;height:62px;flex:0 0 62px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font:24px var(--serif);}
+.contact-card-heading h3{margin:0;color:var(--gold);font:28px var(--serif);}
+.contact-card-heading p{margin:4px 0 0;color:#aaa;font-size:10px;}
+.contact-detail{display:flex;flex-direction:column;gap:2px;padding:17px 0;border-bottom:1px solid #ffffff20;}
+.contact-detail span{font-size:8px;letter-spacing:2px;color:var(--gold);}
+.contact-detail strong{font-size:14px;font-weight:500;overflow-wrap:anywhere;}
+.contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;}
+.contact-actions a{min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:9px;letter-spacing:1px;font-weight:600;}
+.contact-whatsapp{background:var(--gold);color:#090909;}
+.contact-email{border:1px solid var(--gold);color:var(--gold);}
+.contact-note{max-width:620px;margin:24px auto 0;color:#aaa;font-size:11px;}
+@media(max-width:700px){.contact-card{padding:22px 18px;}.contact-card-heading h3{font-size:24px;}.contact-actions{grid-template-columns:1fr;}.contact-detail strong{font-size:13px;}}
